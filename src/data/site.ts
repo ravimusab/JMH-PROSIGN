@@ -314,6 +314,15 @@ export const lookbook: {
   {
     cats: ["sacs"],
     famille: "atelier",
+    src: "/media/atelier-housse-bleu.jpg",
+    alt: "Housse à vêtements bleu marine avec rabat et poche en pagne vert et blanc, fabriquée à l'atelier",
+    caption: "Housse à vêtements bleu pagne",
+    w: 1000,
+    h: 1326,
+  },
+  {
+    cats: ["sacs"],
+    famille: "atelier",
     src: "/media/atelier-trousse.jpg",
     alt: "Trousse grise zippée avec poche plaquée, fabriquée à l'atelier",
     caption: "Trousse grise",
