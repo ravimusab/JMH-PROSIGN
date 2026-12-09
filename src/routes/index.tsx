@@ -17,6 +17,27 @@ const whatsappLink = `https://wa.me/${company.whatsapp}?text=${encodeURIComponen
   "Bonjour JMH Pro'Sign, je souhaite un devis pour ",
 )}`;
 
+const dernieresPieces = [
+  {
+    src: "/media/atelier-sac-voyage.jpg",
+    alt: "Sac de voyage en tissu à carreaux violet, fabriqué à l'atelier",
+    width: 1000,
+    height: 841,
+  },
+  {
+    src: "/media/atelier-cabas-pagne.jpg",
+    alt: "Sac cabas en pagne rose et vert, fabriqué à l'atelier",
+    width: 1000,
+    height: 1020,
+  },
+  {
+    src: "/media/atelier-trousse.jpg",
+    alt: "Trousse grise zippée, fabriquée à l'atelier",
+    width: 1000,
+    height: 1000,
+  },
+];
+
 function HomePage() {
   return (
     <SiteShell>
@@ -92,6 +113,32 @@ function HomePage() {
             </article>
           ))}
         </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-5 pt-16">
+        <p className="text-sm font-semibold tracking-widest text-ember uppercase">
+          Fabriqué à l'atelier
+        </p>
+        <h2 className="mt-2 text-3xl font-bold sm:text-4xl">Nos dernières pièces.</h2>
+        <div className="mt-8 grid items-start gap-4 sm:grid-cols-3">
+          {dernieresPieces.map((piece) => (
+            <img
+              key={piece.src}
+              src={piece.src}
+              alt={piece.alt}
+              width={piece.width}
+              height={piece.height}
+              loading="lazy"
+              className="h-auto w-full border border-line"
+            />
+          ))}
+        </div>
+        <Link
+          to="/realisations"
+          className="mt-6 inline-flex h-12 items-center justify-center border border-ink px-5 text-sm font-semibold"
+        >
+          Voir toutes les réalisations
+        </Link>
       </section>
 
       <section className="mx-auto max-w-6xl px-5 py-16">
