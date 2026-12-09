@@ -31,10 +31,10 @@ const dernieresPieces = [
     height: 1020,
   },
   {
-    src: "/media/atelier-trousse.jpg",
-    alt: "Trousse grise zippée, fabriquée à l'atelier",
+    src: "/media/atelier-sac-kente.jpg",
+    alt: "Porte-document en pagne kenté vert, jaune et rouge, fabriqué à l'atelier",
     width: 1000,
-    height: 1000,
+    height: 750,
   },
 ];
 
