@@ -36,6 +36,12 @@ const dernieresPieces = [
     width: 1000,
     height: 750,
   },
+  {
+    src: "/media/atelier-housse-bleu.jpg",
+    alt: "Housse à vêtements bleu marine avec rabat et poche en pagne, fabriquée à l'atelier",
+    width: 1000,
+    height: 1326,
+  },
 ];
 
 function HomePage() {
@@ -120,7 +126,7 @@ function HomePage() {
           Fabriqué à l'atelier
         </p>
         <h2 className="mt-2 text-3xl font-bold sm:text-4xl">Nos dernières pièces.</h2>
-        <div className="mt-8 grid items-start gap-4 sm:grid-cols-3">
+        <div className="mt-8 grid items-start gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {dernieresPieces.map((piece) => (
             <img
               key={piece.src}
