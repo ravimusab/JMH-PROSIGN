@@ -370,6 +370,24 @@ export const lookbook: {
     alt: "Planche : blocs-notes, agendas, porte-documents, sacs et housses",
     caption: "Papeterie, housses et porte-documents (sur demande)",
   },
+  {
+    cats: ["signaletique"],
+    famille: "personnalisation",
+    src: "/media/signaletique-bache.jpg",
+    alt: "Bâche publicitaire JMH Pro'Sign, fond bleu et motifs wax, logo et mention Confection, Sacs, Vêtements, Accessoires",
+    caption: "Bâche publicitaire (modèle d'exemple)",
+    w: 1400,
+    h: 659,
+  },
+  {
+    cats: ["signaletique"],
+    famille: "personnalisation",
+    src: "/media/signaletique-kakemono.jpg",
+    alt: "Kakemono JMH Pro'Sign, L'art de la confection personnalisée, sacs, housses, t-shirts et casquettes en motifs wax",
+    caption: "Kakemono (modèle d'exemple)",
+    w: 1000,
+    h: 2000,
+  },
 ];
 
 export const engagements = [
