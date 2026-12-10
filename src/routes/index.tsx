@@ -147,6 +147,35 @@ function HomePage() {
         </Link>
       </section>
 
+      <section className="mx-auto grid max-w-6xl items-center gap-10 px-5 pt-16 md:grid-cols-2">
+        <img
+          src="/media/signaletique-kakemono.jpg"
+          alt="Kakemono JMH Pro'Sign : l'art de la confection personnalisée, sacs, housses, t-shirts et casquettes en motifs wax"
+          width={1000}
+          height={2000}
+          loading="lazy"
+          className="mx-auto h-auto w-full max-w-xs"
+        />
+        <div>
+          <p className="text-sm font-semibold tracking-widest text-ember uppercase">
+            Impression grand format
+          </p>
+          <h2 className="mt-2 text-3xl font-bold sm:text-4xl">
+            Votre image, du sac au kakemono.
+          </h2>
+          <p className="mt-4 leading-relaxed text-muted">
+            Bâches, kakemonos, flyers et affiches : l'impression grand format est tenue dans le
+            même atelier que vos sacs, avec les mêmes couleurs et le même logo.
+          </p>
+          <Link
+            to="/realisations"
+            className="mt-6 inline-flex h-12 items-center justify-center border border-ink px-5 text-sm font-semibold"
+          >
+            Voir les supports imprimés
+          </Link>
+        </div>
+      </section>
+
       <section className="mx-auto max-w-6xl px-5 py-16">
         <div className="max-w-2xl">
           <p className="text-sm font-semibold tracking-widest text-ember uppercase">L'atelier</p>
