@@ -224,10 +224,10 @@ export const lookbook: {
     cats: ["sacs"],
     famille: "atelier",
     src: "/media/atelier-cabas-wax.jpg",
-    alt: "Cabas en tissu wax jaune et marron, anses bleues, fabriqué à l'atelier",
+    alt: "Cabas en tissu wax jaune et marron, anses bleues, fermeture zippée, fabriqué à l'atelier",
     caption: "",
     w: 1000,
-    h: 1000,
+    h: 1033,
   },
   {
     cats: ["textile"],
@@ -359,6 +359,15 @@ export const lookbook: {
   {
     cats: ["textile"],
     famille: "personnalisation",
+    src: "/media/personnalisation-polo.jpg",
+    alt: "Polo bleu marine avec logo JMH Pro'Sign brodé sur la poitrine",
+    caption: "Polo brodé à votre logo (modèle d'exemple)",
+    w: 1000,
+    h: 1000,
+  },
+  {
+    cats: ["textile"],
+    famille: "personnalisation",
     src: "/media/textile.jpg",
     alt: "Casquettes, t-shirts et polos aux couleurs JMH Pro'Sign",
     caption: "T-shirts, polos et casquettes (modèles d'exemple)",
@@ -387,6 +396,15 @@ export const lookbook: {
     caption: "Kakemono (modèle d'exemple)",
     w: 1000,
     h: 2000,
+  },
+  {
+    cats: ["signaletique"],
+    famille: "personnalisation",
+    src: "/media/personnalisation-carte-pvc.jpg",
+    alt: "Cartes professionnelles en PVC JMH Pro'Sign, recto bleu marine avec logo et verso à compléter",
+    caption: "Carte professionnelle PVC (modèle d'exemple)",
+    w: 1000,
+    h: 1000,
   },
 ];
 
