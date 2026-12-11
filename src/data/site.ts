@@ -406,6 +406,15 @@ export const lookbook: {
     w: 1000,
     h: 1000,
   },
+  {
+    cats: ["signaletique"],
+    famille: "personnalisation",
+    src: "/media/personnalisation-stickers.jpg",
+    alt: "Planche de stickers et autocollants JMH Pro'Sign : logos ronds et rectangulaires, packaging et vitrine",
+    caption: "Stickers et autocollants (modèles d'exemple)",
+    w: 1200,
+    h: 1200,
+  },
 ];
 
 export const engagements = [
