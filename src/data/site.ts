@@ -141,7 +141,7 @@ export const offerings: { cat: OfferingCat; title: string; detail: string }[] = 
   {
     cat: "papeterie",
     title: "Cartes de visite",
-    detail: "Recto verso, QR code possible, papier qui tient en main.",
+    detail: "Cartes simples, recto verso, papier qui tient en main.",
   },
   {
     cat: "papeterie",
@@ -393,6 +393,15 @@ export const lookbook: {
     h: 1250,
   },
   {
+    cats: ["papeterie"],
+    famille: "personnalisation",
+    src: "/media/personnalisation-cartes-visite.jpg",
+    alt: "Cartes de visite JMH Pro'Sign, recto bleu marine avec logo et espace pour nom et coordonnées, verso blanc avec logo et services",
+    caption: "Cartes de visite recto verso (modèles d'exemple)",
+    w: 1000,
+    h: 1247,
+  },
+  {
     cats: ["textile"],
     famille: "personnalisation",
     src: "/media/personnalisation-polo-motifs.jpg",
@@ -407,6 +416,15 @@ export const lookbook: {
     src: "/media/personnalisation-polo.jpg",
     alt: "Polo bleu marine avec logo JMH Pro'Sign brodé sur la poitrine",
     caption: "Polo brodé à votre logo (modèle d'exemple)",
+    w: 1000,
+    h: 1000,
+  },
+  {
+    cats: ["textile"],
+    famille: "personnalisation",
+    src: "/media/personnalisation-casquettes.jpg",
+    alt: "Casquette orange, casquette bleu marine et bob beige avec le sigle JMH, en broderie ou en impression",
+    caption: "Casquettes et bob, broderie ou impression du sigle (modèles d'exemple)",
     w: 1000,
     h: 1000,
   },
