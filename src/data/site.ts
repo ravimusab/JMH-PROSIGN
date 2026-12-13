@@ -240,6 +240,15 @@ export const lookbook: {
     h: 1000,
   },
   {
+    cats: ["textile"],
+    famille: "atelier",
+    src: "/media/atelier-gilet-dos.jpg",
+    alt: "Dos du gilet de sécurité jaune fluo à bandes réfléchissantes, logo JMH Pro'Sign imprimé, fabriqué à l'atelier",
+    caption: "B001 Gilet de sécurité (vue de dos)",
+    w: 1000,
+    h: 1000,
+  },
+  {
     cats: ["sacs"],
     famille: "atelier",
     src: "/media/atelier-planche.jpg",
