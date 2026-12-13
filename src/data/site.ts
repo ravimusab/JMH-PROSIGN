@@ -421,6 +421,15 @@ export const lookbook: {
     h: 1247,
   },
   {
+    cats: ["papeterie"],
+    famille: "atelier",
+    src: "/media/atelier-conferencier.jpg",
+    alt: "Conférencier (porte-document) gris-bleu avec bande blanche et fermeture à languette, fabriqué à l'atelier, logo ou nom du client en façade",
+    caption: "C011 Conférencier",
+    w: 1000,
+    h: 1286,
+  },
+  {
     cats: ["textile"],
     famille: "personnalisation",
     src: "/media/personnalisation-polo-motifs.jpg",
