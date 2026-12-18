@@ -23,6 +23,26 @@ export type Article = {
 
 export const boutique: Article[] = [
   {
+    ref: "A004",
+    cat: "sacs",
+    titre: "Sac à dos bleu et rouge",
+    src: "/media/atelier-sac-a-dos-bleu-rouge.jpg",
+    alt: "Sac à dos bleu marine et rouge avec un verset imprimé sur le devant, fabriqué à l'atelier",
+    w: 1000,
+    h: 802,
+    prix: null,
+  },
+  {
+    ref: "A005",
+    cat: "sacs",
+    titre: "Sac de sport personnalisé",
+    src: "/media/atelier-sac-de-sport.jpg",
+    alt: "Sac de sport bleu marine avec logo imprimé et bande à motifs, personnalisé par l'atelier",
+    w: 1000,
+    h: 800,
+    prix: null,
+  },
+  {
     ref: "A012",
     cat: "sacs",
     titre: "Cabas wax jaune et marron",
@@ -190,6 +210,16 @@ export const boutique: Article[] = [
     alt: "Conférencier (porte-document) gris-bleu avec bande blanche et fermeture à languette, fabriqué à l'atelier, logo ou nom du client en façade",
     w: 1000,
     h: 1286,
+    prix: null,
+  },
+  {
+    ref: "A061",
+    cat: "sacs",
+    titre: "Sac de voyage bleu et bordeaux",
+    src: "/media/atelier-sac-de-voyage-bleu.jpg",
+    alt: "Sac de voyage bleu et bordeaux avec poche zippée et logo JMH Pro'Sign",
+    w: 1000,
+    h: 603,
     prix: null,
   },
 ];
