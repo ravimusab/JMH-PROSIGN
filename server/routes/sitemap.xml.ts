@@ -1,4 +1,4 @@
-const paths = ["/", "/services", "/realisations", "/atelier", "/contact", "/mentions-legales"];
+const paths = ["/", "/services", "/realisations", "/boutique", "/atelier", "/contact", "/mentions-legales"];
 
 export default function sitemap(event: { url: URL; req: { headers: Headers } }) {
   const host = event.req.headers.get("x-forwarded-host") ?? event.req.headers.get("host") ?? event.url.host;
