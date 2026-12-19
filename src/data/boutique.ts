@@ -1,17 +1,20 @@
-import type { OfferingCat } from "@/data/site";
+import type { Famille, OfferingCat } from "@/data/site";
 
-// PAGE BOUTIQUE : un article = un bloc ci-dessous.
+// CATALOGUE SUR DEVIS : un article = un bloc ci-dessous.
 //
 // POUR FIXER UN PRIX : remplace  prix: null  par le montant en FCFA, sans espace.
 //   Exemple prix ferme       ->  prix: 5000,
 //   Exemple « à partir de »  ->  prix: 5000, aPartirDe: true,
-// Tant que prix vaut null, la page affiche « Prix sur demande ».
+// Tant que prix vaut null, la page affiche « Prix sur devis ».
+//
+// famille : "atelier" = pièce fabriquée à l'atelier ; "personnalisation" = modèle d'exemple personnalisé.
 //
 // POUR AJOUTER UN ARTICLE : copie un bloc, change ref, titre, src (fichier dans public/media), alt.
 // POUR MASQUER UN ARTICLE : supprime son bloc (la photo reste dans la page Réalisations).
 export type Article = {
   ref: string;
   cat: OfferingCat;
+  famille: Famille;
   titre: string;
   src: string;
   alt: string;
@@ -25,6 +28,7 @@ export const boutique: Article[] = [
   {
     ref: "A004",
     cat: "sacs",
+    famille: "atelier",
     titre: "Sac à dos bleu et rouge",
     src: "/media/atelier-sac-a-dos-bleu-rouge.jpg",
     alt: "Sac à dos bleu marine et rouge avec un verset imprimé sur le devant, fabriqué à l'atelier",
@@ -35,6 +39,7 @@ export const boutique: Article[] = [
   {
     ref: "A005",
     cat: "sacs",
+    famille: "atelier",
     titre: "Sac de sport personnalisé",
     src: "/media/atelier-sac-de-sport.jpg",
     alt: "Sac de sport bleu marine avec logo imprimé et bande à motifs, personnalisé par l'atelier",
@@ -45,6 +50,7 @@ export const boutique: Article[] = [
   {
     ref: "A012",
     cat: "sacs",
+    famille: "atelier",
     titre: "Cabas wax jaune et marron",
     src: "/media/atelier-cabas-wax.jpg",
     alt: "Cabas en tissu wax jaune et marron, anses bleues, fermeture zippée, fabriqué à l'atelier",
@@ -55,6 +61,7 @@ export const boutique: Article[] = [
   {
     ref: "B001",
     cat: "textile",
+    famille: "atelier",
     titre: "Gilet de sécurité",
     src: "/media/atelier-gilet.jpg",
     alt: "Gilet de sécurité jaune fluo à bandes réfléchissantes, fabriqué à l'atelier",
@@ -65,6 +72,7 @@ export const boutique: Article[] = [
   {
     ref: "A019",
     cat: "sacs",
+    famille: "atelier",
     titre: "Sac shopping bandes wax",
     src: "/media/shopping.jpg",
     alt: "Deux sacs shopping bleus à bandes wax, marque JMH Pro'Sign",
@@ -75,6 +83,7 @@ export const boutique: Article[] = [
   {
     ref: "A020",
     cat: "sacs",
+    famille: "atelier",
     titre: "Pochette porte-documents bleue",
     src: "/media/atelier-pochette-bleue.jpg",
     alt: "Pochette porte-documents bleue à rabat et bouton pression, vue fermée, ouverte et de côté, fabriquée à l'atelier",
@@ -85,6 +94,7 @@ export const boutique: Article[] = [
   {
     ref: "A021",
     cat: "sacs",
+    famille: "atelier",
     titre: "Sac de voyage violet",
     src: "/media/atelier-sac-voyage.jpg",
     alt: "Sac de voyage en tissu à carreaux violet, anses noires et fermeture zippée, fabriqué à l'atelier",
@@ -95,6 +105,7 @@ export const boutique: Article[] = [
   {
     ref: "A022",
     cat: "sacs",
+    famille: "atelier",
     titre: "Sac cabas en pagne",
     src: "/media/atelier-cabas-pagne.jpg",
     alt: "Cabas en pagne rose et vert, anses noires, fabriqué à l'atelier",
@@ -105,6 +116,7 @@ export const boutique: Article[] = [
   {
     ref: "A023",
     cat: "sacs",
+    famille: "atelier",
     titre: "Sac isotherme rouge",
     src: "/media/atelier-isotherme.jpg",
     alt: "Sac isotherme rouge et bleu marine à bretelle noire, fabriqué à l'atelier",
@@ -115,6 +127,7 @@ export const boutique: Article[] = [
   {
     ref: "A024",
     cat: "sacs",
+    famille: "atelier",
     titre: "Housse à vêtements bordeaux",
     src: "/media/atelier-housse.jpg",
     alt: "Housse à vêtements bordeaux à liseré noir, avec poche zippée, fabriquée à l'atelier",
@@ -125,6 +138,7 @@ export const boutique: Article[] = [
   {
     ref: "A025",
     cat: "sacs",
+    famille: "atelier",
     titre: "Housse à vêtements bleu pagne",
     src: "/media/atelier-housse-bleu.jpg",
     alt: "Housse à vêtements bleu marine avec rabat et poche en pagne vert et blanc, fabriquée à l'atelier",
@@ -135,6 +149,7 @@ export const boutique: Article[] = [
   {
     ref: "A026",
     cat: "sacs",
+    famille: "atelier",
     titre: "Trousse de maquillage grise",
     src: "/media/atelier-trousse.jpg",
     alt: "Trousse de maquillage grise zippée avec poche plaquée, fabriquée à l'atelier",
@@ -145,6 +160,7 @@ export const boutique: Article[] = [
   {
     ref: "A027",
     cat: "sacs",
+    famille: "atelier",
     titre: "Sac pagne kenté vert",
     src: "/media/atelier-sac-kente.jpg",
     alt: "Porte-document en pagne kenté jaune, bleu et rouge, bordure verte, fermeture à clé, fabriqué à l'atelier",
@@ -155,6 +171,7 @@ export const boutique: Article[] = [
   {
     ref: "A028",
     cat: "sacs",
+    famille: "atelier",
     titre: "Sac cabas batik",
     src: "/media/atelier-cabas-a001.jpg",
     alt: "Sac cabas en tissu batik brun, jaune et noir, anses noires, fabriqué à l'atelier",
@@ -165,6 +182,7 @@ export const boutique: Article[] = [
   {
     ref: "A056",
     cat: "sacs",
+    famille: "atelier",
     titre: "Sac bandoulière motif africain",
     src: "/media/atelier-bandouliere-kente.jpg",
     alt: "Sac bandoulière noir avec liseré et bande de pagne kenté jaune, violet et vert, vue de face et de dos, fabriqué à l'atelier",
@@ -175,6 +193,7 @@ export const boutique: Article[] = [
   {
     ref: "A057",
     cat: "sacs",
+    famille: "atelier",
     titre: "Sac bandoulière wax rouge et jaune",
     src: "/media/atelier-bandouliere-wax.jpg",
     alt: "Sac bandoulière en tissu wax rouge et jaune avec dos noir zippé, fabriqué à l'atelier",
@@ -185,6 +204,7 @@ export const boutique: Article[] = [
   {
     ref: "A058",
     cat: "sacs",
+    famille: "atelier",
     titre: "Trousse motif africain",
     src: "/media/atelier-trousse-africaine.jpg",
     alt: "Trousse noire zippée avec panneau en tissu kenté jaune, vert et bleu, vue de face et de dos, fabriquée à l'atelier",
@@ -195,6 +215,7 @@ export const boutique: Article[] = [
   {
     ref: "A059",
     cat: "sacs",
+    famille: "atelier",
     titre: "Sac bandoulière noir, motif africain",
     src: "/media/atelier-bandouliere-noire.jpg",
     alt: "Sac bandoulière noir avec pointe en tissu kenté jaune, vert et violet, vue de face et de dos, fabriqué à l'atelier",
@@ -205,6 +226,7 @@ export const boutique: Article[] = [
   {
     ref: "A060",
     cat: "sacs",
+    famille: "atelier",
     titre: "Conférencier",
     src: "/media/atelier-conferencier.jpg",
     alt: "Conférencier (porte-document) gris-bleu avec bande blanche et fermeture à languette, fabriqué à l'atelier, logo ou nom du client en façade",
@@ -215,11 +237,122 @@ export const boutique: Article[] = [
   {
     ref: "A061",
     cat: "sacs",
+    famille: "atelier",
     titre: "Sac de voyage bleu et bordeaux",
     src: "/media/atelier-sac-de-voyage-bleu.jpg",
     alt: "Sac de voyage bleu et bordeaux avec poche zippée et logo JMH Pro'Sign",
     w: 1000,
     h: 603,
+    prix: null,
+  },
+  {
+    ref: "C006",
+    cat: "papeterie",
+    famille: "personnalisation",
+    titre: "Cartes de visite",
+    src: "/media/personnalisation-cartes-visite.jpg",
+    alt: "Cartes de visite JMH Pro'Sign, recto bleu marine avec logo et espace pour nom et coordonnées, verso blanc avec logo et services",
+    w: 1000,
+    h: 1247,
+    prix: null,
+  },
+  {
+    ref: "B007 · B008",
+    cat: "textile",
+    famille: "personnalisation",
+    titre: "Casquettes et bob",
+    src: "/media/personnalisation-casquettes.jpg",
+    alt: "Casquette orange, casquette bleu marine et bob beige avec le sigle JMH, en broderie ou en impression",
+    w: 1000,
+    h: 1000,
+    prix: null,
+  },
+  {
+    ref: "B005",
+    cat: "textile",
+    famille: "personnalisation",
+    titre: "Polo blanc à motifs",
+    src: "/media/personnalisation-polo-motifs.jpg",
+    alt: "Polo blanc à col bleu nuit et motifs graphiques sur les manches et le bas",
+    w: 1000,
+    h: 1083,
+    prix: null,
+  },
+  {
+    ref: "B006",
+    cat: "textile",
+    famille: "personnalisation",
+    titre: "Polo brodé",
+    src: "/media/personnalisation-polo.jpg",
+    alt: "Polo bleu marine avec logo JMH Pro'Sign brodé sur la poitrine",
+    w: 1000,
+    h: 1000,
+    prix: null,
+  },
+  {
+    ref: "C012",
+    cat: "papeterie",
+    famille: "personnalisation",
+    titre: "Mug personnalisé",
+    src: "/media/personnalisation-mug.jpg",
+    alt: "Mug blanc personnalisé avec une illustration imprimée",
+    w: 1000,
+    h: 1450,
+    prix: null,
+  },
+  {
+    ref: "C013",
+    cat: "papeterie",
+    famille: "personnalisation",
+    titre: "Gourde personnalisée",
+    src: "/media/personnalisation-gourde.jpg",
+    alt: "Deux gourdes bleues personnalisées avec un texte et un logo d'entreprise imprimés",
+    w: 1000,
+    h: 1250,
+    prix: null,
+  },
+  {
+    ref: "D001",
+    cat: "signaletique",
+    famille: "personnalisation",
+    titre: "Bâche publicitaire",
+    src: "/media/signaletique-bache.jpg",
+    alt: "Bâche publicitaire JMH Pro'Sign, fond bleu et motifs wax, logo et mention Confection, Sacs, Vêtements, Accessoires",
+    w: 1400,
+    h: 659,
+    prix: null,
+  },
+  {
+    ref: "D002",
+    cat: "signaletique",
+    famille: "personnalisation",
+    titre: "Kakemono",
+    src: "/media/signaletique-kakemono.jpg",
+    alt: "Kakemono JMH Pro'Sign, L'art de la confection personnalisée, sacs, housses, t-shirts et casquettes en motifs wax",
+    w: 1000,
+    h: 2000,
+    prix: null,
+  },
+  {
+    ref: "D003",
+    cat: "signaletique",
+    famille: "personnalisation",
+    titre: "Carte professionnelle PVC",
+    src: "/media/personnalisation-carte-pvc.jpg",
+    alt: "Cartes professionnelles en PVC JMH Pro'Sign, recto bleu marine avec logo et verso à compléter",
+    w: 1000,
+    h: 1000,
+    prix: null,
+  },
+  {
+    ref: "D004",
+    cat: "signaletique",
+    famille: "personnalisation",
+    titre: "Stickers et autocollants",
+    src: "/media/personnalisation-stickers.jpg",
+    alt: "Planche de stickers et autocollants JMH Pro'Sign : logos ronds et rectangulaires, packaging et vitrine",
+    w: 1200,
+    h: 1200,
     prix: null,
   },
 ];
