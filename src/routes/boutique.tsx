@@ -7,11 +7,11 @@ import { categories, company } from "@/data/site";
 export const Route = createFileRoute("/boutique")({
   head: () => ({
     meta: [
-      { title: "Boutique — JMH Pro'Sign" },
+      { title: "Catalogue — Commander sur devis — JMH Pro'Sign" },
       {
         name: "description",
         content:
-          "Sacs et pièces fabriqués à l'atelier JMH Pro'Sign à Abidjan : choisissez une référence et commandez sur WhatsApp.",
+          "Catalogue JMH Pro'Sign à Abidjan : choisissez une référence, précisez quantité et personnalisation, et recevez un devis sur WhatsApp.",
       },
     ],
   }),
@@ -21,12 +21,18 @@ export const Route = createFileRoute("/boutique")({
 const nombre = new Intl.NumberFormat("fr-FR");
 
 function prixTexte(article: Article) {
-  if (article.prix === null) return "Prix sur demande";
+  if (article.prix === null) return "Prix sur devis";
   return `${article.aPartirDe ? "À partir de " : ""}${nombre.format(article.prix)} FCFA`;
 }
 
 function lienCommande(article: Article) {
-  const message = `Bonjour JMH Pro'Sign, je souhaite commander l'article ${article.ref} : ${article.titre}.`;
+  const message = [
+    `Bonjour JMH Pro'Sign, je suis intéressé par l'article ${article.ref} : ${article.titre}.`,
+    "Quantité : ",
+    "Couleur : ",
+    "Logo ou nom à personnaliser : ",
+    "Date souhaitée : ",
+  ].join("\n");
   return `https://wa.me/${company.whatsapp}?text=${encodeURIComponent(message)}`;
 }
 
@@ -45,16 +51,16 @@ function BoutiquePage() {
   return (
     <SiteShell>
       <section className="mx-auto max-w-6xl px-5 py-14">
-        <p className="text-sm font-semibold tracking-widest text-ember uppercase">Boutique</p>
+        <p className="text-sm font-semibold tracking-widest text-ember uppercase">Catalogue</p>
         <h1 className="mt-3 max-w-3xl text-4xl font-extrabold sm:text-5xl">
-          Pièces fabriquées à l'atelier.
+          Choisissez une référence, commandez sur devis.
         </h1>
         <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted">
-          Choisissez une référence, puis commandez-la sur WhatsApp. Chaque pièce peut être adaptée
-          à votre logo, vos couleurs et votre quantité.
+          Prix selon la quantité et la personnalisation. Réponse rapide sur WhatsApp. Chaque pièce
+          peut être adaptée à votre logo, vos couleurs et votre quantité.
         </p>
 
-        <div className="mt-8 flex flex-wrap gap-2" role="group" aria-label="Filtrer la boutique">
+        <div className="mt-8 flex flex-wrap gap-2" role="group" aria-label="Filtrer le catalogue">
           {filtres.map((category) => {
             const selected = active === category.id;
             return (
@@ -91,6 +97,11 @@ function BoutiquePage() {
                   Réf. {article.ref}
                 </p>
                 <h2 className="mt-1 text-lg font-bold leading-snug">{article.titre}</h2>
+                <p className="mt-1 text-sm text-muted">
+                  {article.famille === "atelier"
+                    ? "Fabriqué à l'atelier"
+                    : "Personnalisation : votre logo, vos couleurs"}
+                </p>
                 <p className="mt-3 text-base font-semibold text-cobalt">{prixTexte(article)}</p>
                 <a
                   href={lienCommande(article)}
@@ -98,7 +109,7 @@ function BoutiquePage() {
                   rel="noopener noreferrer"
                   className="mt-4 inline-flex h-11 items-center justify-center bg-ink px-4 text-sm font-semibold text-paper"
                 >
-                  Commander sur WhatsApp
+                  Demander un devis sur WhatsApp
                 </a>
               </div>
             </li>
