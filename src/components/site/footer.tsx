@@ -29,7 +29,7 @@ export function SiteFooter() {
             </li>
             <li>
               <Link to="/boutique" className="hover:text-ember">
-                Boutique
+                Catalogue
               </Link>
             </li>
             <li>
