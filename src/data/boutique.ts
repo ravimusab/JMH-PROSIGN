@@ -246,6 +246,17 @@ export const boutique: Article[] = [
     prix: null,
   },
   {
+    ref: "A062",
+    cat: "sacs",
+    famille: "atelier",
+    titre: "Sac bandoulière kenté orange",
+    src: "/media/atelier-bandouliere-orange.jpg",
+    alt: "Sac bandoulière noir avec panneau en tissu kenté orange, bleu, rose et turquoise, vue de face et de dos, fabriqué à l'atelier",
+    w: 1000,
+    h: 1250,
+    prix: null,
+  },
+  {
     ref: "C006",
     cat: "papeterie",
     famille: "personnalisation",
