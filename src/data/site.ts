@@ -403,6 +403,15 @@ export const lookbook: {
     h: 1250,
   },
   {
+    cats: ["sacs"],
+    famille: "atelier",
+    src: "/media/atelier-bandouliere-orange.jpg",
+    alt: "Sac bandoulière noir avec panneau en tissu kenté orange, bleu, rose et turquoise, vue de face et de dos, fabriqué à l'atelier",
+    caption: "A062 Sac bandoulière kenté orange",
+    w: 1000,
+    h: 1250,
+  },
+  {
     cats: ["sacs", "textile"],
     famille: "personnalisation",
     src: "/media/personnalisation-planche.jpg",
